@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="API Regression Test Suite" verbose="4">
+
+    <!-- Listeners -->
+    <listeners>       
+        
+        <listener class-name="com.aventstack.chaintest.plugins.ChainTestListener"/>
+        
+    </listeners>
+
+    <!-- Get User API Test -->
+    <test name="Go Rest API Test - Get User">
+        <classes>
+            <class name="com.qa.api.gorest.tests.GetUserTest"/>
+        </classes>
+    </test>
+
+    <!-- Create User API Test -->
+    <test name="Go Rest API Test - Create User">
+        <classes>
+            <class name="com.qa.api.gorest.tests.CreateUserTest"/>
+        </classes>
+    </test>
+
+    <!-- Update User API Test -->
+    <test name="Go Rest API Test - Update User">
+        <classes>
+            <class name="com.qa.api.gorest.tests.UpdateUserTest"/>
+        </classes>
+    </test>
+
+    <!-- Delete User API Test -->
+    <test name="Go Rest API Test - Delete User">
+        <classes>
+            <class name="com.qa.api.gorest.tests.DeleteUserTest"/>
+        </classes>
+    </test>
+    
+    <!--Get User with Deserialization Test-->
+    <test name="Go Rest API Test - Deserialization Testr">
+        <classes>
+            <class name="com.qa.api.gorest.tests.GetAUserWithDeserializationTest"/>
+        </classes>
+    </test>
+    
+    <!--Get User with Product API Test-->
+    <test name="Products API Test - ProductAPITest">
+        <classes>
+            <class name="com.qa.api.products.tests.ProductApiTest"/>
+        </classes>
+    </test>
+    
+    <!--Get User Product API Test with JsonPath-->
+    <test name="Products API Test - ProductAPITestWithJsonPath">
+        <classes>
+            <class name="com.qa.api.products.tests.ProductAPITestWithJsonPath"/>
+        </classes>
+    </test>
+
+</suite>
