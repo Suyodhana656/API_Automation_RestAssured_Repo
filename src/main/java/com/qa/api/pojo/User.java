@@ -15,7 +15,7 @@ import lombok.NoArgsConstructor;
 @JsonInclude(Include.NON_NULL)
 public class User {
 	
-	private Integer Id;
+	private Integer id;
 	private String name;
 	private String email;
 	private String gender;
